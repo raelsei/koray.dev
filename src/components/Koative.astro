@@ -1,36 +1,34 @@
 ---
 /**
- * The word koative with the studio's two dots in front of it: the only colour
- * on the site (brain/brand.md, "Koray (personal)"). Sized in em, so it sits
- * at whatever scale the sentence around it is set.
+ * The koative logotype inline: the company's mark is the first letter, and the
+ * only colour on the site. The paths are koative.com's brand/svg/mark.svg.
+ * Sized in em, so it sits at whatever scale the sentence around it is set.
  */
 ---
 
-<span class="koative">
-  <span class="dots" aria-hidden="true">
-    <i></i>
-    <i></i>
-  </span>
-  koative
+<span class="sr-only">koative</span>
+<span class="koative" aria-hidden="true">
+  <svg viewBox="10 0 84 100">
+    <path fill="#ff2e1f" d="M10 0H34V100H10Z"></path>
+    <path fill="#12d95a" d="M60 0H94L10 84V50Z"></path>
+    <path fill="#2457ff" d="M60 100H94L10 16V50Z"></path>
+    <path fill="#ffe14a" d="M10 50 34 26V60L10 84Z"></path>
+    <path fill="#ff5ce1" d="M10 50 34 74V40L10 16Z"></path>
+    <path fill="#3fe6ff" d="M10 50 27 33 44 50 27 67Z"></path>
+    <path fill="#fff" d="M10 50 27 33 34 40V60L27 67Z"></path>
+  </svg>
+  oative
 </span>
 
 <style>
   .koative {
     white-space: nowrap;
   }
-  .dots {
-    display: inline-flex;
-    gap: 0.07em;
-    margin-inline-end: 0.16em;
-    vertical-align: 0.1em;
-  }
-  .dots i {
-    width: 0.4em;
-    height: 0.4em;
-    border-radius: 50%;
-    background: var(--koative-blue);
-  }
-  .dots i + i {
-    background: var(--koative-coral);
+  svg {
+    display: inline-block;
+    height: 0.72em;
+    width: 0.605em;
+    margin-inline-end: 0.01em;
+    vertical-align: baseline;
   }
 </style>

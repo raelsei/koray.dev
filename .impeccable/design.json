@@ -9,9 +9,7 @@
       "soft": { "role": "neutral", "displayName": "Soft grey", "canonical": "#a9a9b0" },
       "muted-foreground": { "role": "neutral", "displayName": "Meta grey", "canonical": "#8a8a91" },
       "muted": { "role": "neutral", "displayName": "Surface", "canonical": "#141417" },
-      "border": { "role": "neutral", "displayName": "Hairline", "canonical": "#26262b" },
-      "koative-blue": { "role": "accent", "displayName": "koative blue (dot only)", "canonical": "#2f3bff" },
-      "koative-coral": { "role": "accent", "displayName": "koative coral (dot only)", "canonical": "#ff5b45" }
+      "border": { "role": "neutral", "displayName": "Hairline", "canonical": "#26262b" }
     },
     "typographyMeta": {
       "display": { "displayName": "Display", "purpose": "The home intro sentence and page titles." },
@@ -64,7 +62,7 @@
   ],
   "narrative": {
     "northStar": "The contact sheet",
-    "overview": "One B&W portrait and one plain sentence, then ledgers of real things. Light on the koative void, in greys; the koative dots are the only colour.",
+    "overview": "One B&W portrait and one plain sentence, then ledgers of real things. Light on the koative void, in greys; the koative mark is the only colour.",
     "keyCharacteristics": ["Monochrome", "Clash Grotesk display, Switzer text", "Hairline ledgers", "Portrait that develops on load"],
     "rules": [
       { "name": "Two dots only", "body": "Blue and coral appear only as the dots in front of the word koative.", "section": "colors" },

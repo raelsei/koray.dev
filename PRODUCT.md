@@ -43,7 +43,7 @@ is the story: what shipped, what it does, real dated events.
 - Plain, factual English. No slogans or metaphors.
 - Visual system pinned in `brain/brand.md` → "Koray (personal)": Clash Grotesk
   and Switzer, `#08080a` / `#f2f1ee`, monochrome, B&W portrait. The only colour
-  is the two koative dots (`#2f3bff`, `#ff5b45`) beside the word koative.
+  is the koative mark that opens the word koative.
 
 ## Evidence on Hand
 
