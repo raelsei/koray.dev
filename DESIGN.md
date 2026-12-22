@@ -1,6 +1,6 @@
 ---
 name: koray.dev
-description: Personal hub of Koray Güler. Monochrome koative base, B&W portrait, the two koative dots as the only colour.
+description: Personal hub of Koray Güler. Monochrome koative base, B&W portrait, the koative mark as the only colour.
 colors:
   void: "#08080a"
   light: "#f2f1ee"
@@ -8,8 +8,6 @@ colors:
   muted-foreground: "#8a8a91"
   muted: "#141417"
   border: "#26262b"
-  koative-blue: "#2f3bff"
-  koative-coral: "#ff5b45"
 typography:
   display:
     fontFamily: "Clash Grotesk, sans-serif"
@@ -62,7 +60,7 @@ components:
 A founder homepage set like a contact sheet: one black-and-white portrait, one
 plain sentence, then ledgers of real things (products, dates, links). The
 ground is the koative void; everything is light on dark, in greys. The only
-colour anywhere is the pair of koative dots, blue then coral, in front of the
+colour anywhere is the koative mark, the first letter of the
 word koative. One theme only; there is no light mode.
 
 ## Colors
@@ -73,8 +71,8 @@ word koative. One theme only; there is no light mode.
   clear 4.5:1 on `void` and on `muted`.
 - `muted` is the only surface (inline code, row hover, icon tiles); `border` is
   the hairline between ledger rows.
-- `koative-blue` and `koative-coral` are reserved for the two dots
-  (`src/components/Koative.astro`). Product icons render in greyscale and take
+- The koative mark that opens the word koative (`src/components/Koative.astro`) is
+  the only colour. Product icons render in greyscale and take
   their own colour only on hover or focus.
 
 ## Typography
@@ -120,7 +118,7 @@ square.
 ## Do's and Don'ts
 
 - Do keep copy plain and factual; let the product list carry the page.
-- Do keep every colour except the two dots out of the UI.
+- Do keep every colour except the koative mark out of the UI.
 - Don't add a light theme, gradients, glow, or a second accent.
 - Don't put a label or eyebrow above a heading; the heading column carries it.
 - Don't describe products marked `public: false` beyond their name.

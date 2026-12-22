@@ -30,7 +30,7 @@ const pages = defineCollection({
     description: z.string().optional(),
     ogImage: z.string().optional(),
     canonicalURL: z.string().optional(),
-    /** The home page's one sentence; the word koative gets the two dots. */
+    /** The home page's one sentence; the word koative becomes the logotype. */
     intro: z.string().optional(),
     /** When a dated page (Now) was last brought up to date. */
     updated: z.date().optional(),

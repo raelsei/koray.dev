@@ -8,8 +8,6 @@
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-border: var(--border);
-  --color-koative-blue: var(--koative-blue);
-  --color-koative-coral: var(--koative-coral);
   --font-app: var(--font-switzer);
   --font-display: var(--font-clash);
 }
@@ -20,8 +18,8 @@
    on the same void.
 
    Every text token clears WCAG AA (4.5:1) on both the page and the muted
-   surface. The two koative colours are for the dots beside the word koative
-   and nothing else.
+   surface. The only colour is the koative mark that opens the word koative
+   (src/components/Koative.astro).
    ───────────────────────────────────────────────────────────────────────── */
 :root {
   color-scheme: dark;
@@ -33,6 +31,4 @@
   --muted: #141417; /* surface: inline code, buttons */
   --muted-foreground: #8a8a91; /* 5.84:1 on background · 5.36:1 on muted */
   --border: #26262b;
-  --koative-blue: #2f3bff;
-  --koative-coral: #ff5b45;
 }

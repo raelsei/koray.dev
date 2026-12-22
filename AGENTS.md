@@ -116,8 +116,8 @@ attached to. Consequences, each of which has already broken once:
   Routes with a file extension are exempt, so `/rss.xml` stays slash-less.
 - **Colour lives only in `src/styles/theme.css`**, one dark theme, each text
   token with its measured contrast ratio beside it. Every text token clears
-  4.5:1 against both the page and the muted surface. The koative blue and
-  coral are for the two dots in `Koative.astro` and nothing else.
+  4.5:1 against both the page and the muted surface. The only other
+  colour is the koative mark in `Koative.astro`.
 - **Syntax colours are patched for contrast.** `vitesse-dark` ships a few token
   colours under 4.5:1. `src/utils/transformers/contrast.js` moves exactly
   those; change the Shiki theme and re-measure every token colour it emits.
