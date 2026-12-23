@@ -118,6 +118,13 @@ const personImage = new URL(
       <meta name="google-site-verification" content={site.googleVerification} />
     )}
     <ClientRouter />
+    <!-- Cloudflare Web Analytics: counts page views, sets no cookies. By hand, because GitHub serves this site. -->
+    <script
+      is:inline
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "213da0b911ca4db388eb734caed3084b"}'
+    ></script>
   </head>
   <body class="bg-background font-app text-foreground flex min-h-svh flex-col">
     <slot />
