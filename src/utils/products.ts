@@ -12,8 +12,11 @@ const Product = z.object({
   slug: z.string(),
   oneLiner: z.string(),
   status: z.enum(["live", "beta", "building"]),
-  website: z.url(),
-  repo: z.url().startsWith("https://github.com/"),
+  /** Shown as a row in Work; the others are named in one line below it. */
+  featured: z.boolean(),
+  /** Null until the product is open to visitors. */
+  website: z.url().nullable(),
+  repo: z.url().startsWith("https://github.com/").nullable(),
   icon: z.url().nullable(),
   tint: z
     .string()

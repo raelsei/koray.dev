@@ -32,6 +32,8 @@ const { Content: OffKeyboard } = await render(offKeyboard);
 const [lead, rest] = (home.data.intro ?? "").split(/(?<=\.)\s+/);
 
 const products = await getProducts();
+const work = products.filter(p => p.featured);
+const more = products.filter(p => !p.featured);
 const log = (await getCollection("log")).sort(
   (a, b) => b.data.date.getTime() - a.data.date.getTime()
 );
@@ -95,45 +97,69 @@ const schema = [
           </a>
         </p>
       </div>
-      <ul class="body work">
-        {products.map(product => (
-          <li class="group relative">
-            <span class="icon" aria-hidden="true">
-              {product.icon ? (
-                <img
-                  src={product.icon}
-                  alt=""
-                  width="48"
-                  height="48"
-                  loading="lazy"
-                />
-              ) : (
-                product.name.charAt(0).toUpperCase()
-              )}
-            </span>
-            <div class="min-w-0">
-              <h3>
-                <a href={product.website} class="stretched">
+      <div class="body">
+        <ul class="work">
+          {work.map(product => (
+            <li class="group relative">
+              <span class="icon" aria-hidden="true">
+                {product.icon ? (
+                  <img
+                    src={product.icon}
+                    alt=""
+                    width="48"
+                    height="48"
+                    loading="lazy"
+                  />
+                ) : (
+                  product.name.charAt(0).toUpperCase()
+                )}
+              </span>
+              <div class="min-w-0">
+                <h3>
+                  {product.website ? (
+                    <a href={product.website} class="stretched">
+                      {product.name}
+                    </a>
+                  ) : (
+                    product.name
+                  )}
+                </h3>
+                <p class="text-soft mt-1">{product.oneLiner}</p>
+              </div>
+              <div class="meta">
+                <span class:list={["status", product.status]}>
+                  {STATUS_LABEL[product.status]}
+                </span>
+                {product.repo && (
+                  <a
+                    href={product.repo}
+                    class="link-quiet hover:text-foreground relative z-10 -my-2 py-2"
+                    aria-label={`${product.name} source on GitHub`}
+                  >
+                    {t.home.source}
+                  </a>
+                )}
+              </div>
+            </li>
+          ))}
+        </ul>
+        {more.length > 0 && (
+          <p class="text-soft mt-6">
+            {t.home.alsoOpenSource}{" "}
+            {more.map((product, i) => (
+              <>
+                {i > 0 && ", "}
+                <a
+                  href={product.website ?? product.repo}
+                  class="hover:text-foreground underline underline-offset-4"
+                >
                   {product.name}
                 </a>
-              </h3>
-              <p class="text-soft mt-1">{product.oneLiner}</p>
-            </div>
-            <div class="meta">
-              <span class:list={["status", product.status]}>
-                {STATUS_LABEL[product.status]}
-              </span>
-              <a
-                href={product.repo}
-                class="link-quiet hover:text-foreground relative z-10 -my-2 py-2"
-                aria-label={`${product.name} source on GitHub`}
-              >
-                {t.home.source}
-              </a>
-            </div>
-          </li>
-        ))}
-      </ul>
+              </>
+            ))}
+          </p>
+        )}
+      </div>
     </section>
 
     <section class="app-frame section" aria-labelledby="elsewhere-title">

@@ -51,8 +51,7 @@ is the story: what shipped, what it does, real dated events.
 - Products, statuses and one-liners: `brain/products/*.md` via koative.com.
 - Dated events: the `## Log` sections of `brain/products/*.md`.
 - No testimonials, client names, user numbers or revenue. Do not invent any.
-- Products with `public: false` (Heedok, workk.me) are named only, never
-  described.
+- Products with `public: false` in the brain are never named.
 
 ## Accessibility & Inclusion
 

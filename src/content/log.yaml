@@ -1,5 +1,21 @@
 # Dated events, newest first. Only events recorded in the `## Log` sections of
 # brain/products/*.md; nothing is added from memory.
+- id: 2026-12-23-openmacapps
+  date: 2026-12-23
+  text: Redesigned OpenMacApps, with a scan that finds open replacements for the apps you have.
+  url: https://openmacapps.com
+- id: 2026-12-23-bucketdeck
+  date: 2026-12-23
+  text: Released Bucketdeck 0.4 and put Bucketdeck Pro on sale, a one-time purchase.
+  url: https://bucketdeck.com
+- id: 2026-12-23-crispcompress
+  date: 2026-12-23
+  text: Rebuilt Rast and renamed it CrispCompress.
+  url: https://crispcompress.com
+- id: 2026-11-11-openmacapps
+  date: 2026-11-11
+  text: Launched OpenMacApps on Product Hunt.
+  url: https://openmacapps.com
 - id: 2026-10-17-openmacapps
   date: 2026-10-17
   text: Started OpenMacApps and shared it on X as Maco, with 877 open-source Mac apps.
@@ -14,8 +30,8 @@
   url: https://hyperliquid-go.koative.com
 - id: 2026-09-30-rast
   date: 2026-09-30
-  text: Started Rast, image compression in the browser with every format side by side.
-  url: https://rast.koative.com
+  text: Started Rast, now CrispCompress, image compression in the browser.
+  url: https://crispcompress.com
 - id: 2026-09-23-bucketdeck
   date: 2026-09-23
   text: Started Bucketdeck, a native macOS app for Amazon S3 and S3-compatible storage.

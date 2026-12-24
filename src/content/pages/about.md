@@ -14,10 +14,12 @@ mobile apps and trading tools. In 2026 I started koative to build my own.
   each with its license and official download checked.
 - [Bucketdeck](https://bucketdeck.com): a native Mac app for S3 and
   S3-compatible storage.
-- Heedok and workk.me: in development.
+- [CrispCompress](https://crispcompress.com): compresses images in your browser
+  to the smallest file that still looks the same.
+- Heedok: health monitoring for web products. In development, and so is
+  workk.me.
 
-Also open source: [Rast](https://rast.koative.com) (image compression in the
-browser), [Cento](https://cento.koative.com) (100 website templates) and
+Also open source: [Cento](https://cento.koative.com) (100 website templates) and
 [hyperliquid-go](https://hyperliquid-go.koative.com) (Go SDK for Hyperliquid).
 
 ## Working together

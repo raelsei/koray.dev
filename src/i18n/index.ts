@@ -17,6 +17,7 @@ export const t = {
     elsewhere: "Elsewhere",
     log: "Log",
     source: "Source",
+    alsoOpenSource: "Also open source:",
   },
   post: {
     updatedAt: "Updated",

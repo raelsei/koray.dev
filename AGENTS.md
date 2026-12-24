@@ -46,8 +46,9 @@ blank.
 - **Profiles** live in `site.config.ts`: every account in `brain/accounts.md`
   that is ours goes into JSON-LD `sameAs` and `<link rel="me">`; `listed` ones
   are also linked on the home page with `rel="me"`.
-- Products with `public: false` in the brain (Heedok, workk.me) are named,
-  never described.
+- Work shows the products marked `featured` in the feed as rows; the others
+  (Cento, hyperliquid-go) are one line under it (Koray, 2026-12-24).
+- Products with `public: false` in the brain are never named.
 
 Reading time, the Pagefind index and the OG images are derived at build time.
 Never hand-author any of them. Reading time comes from the Markdown body
