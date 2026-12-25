@@ -118,13 +118,42 @@ const personImage = new URL(
       <meta name="google-site-verification" content={site.googleVerification} />
     )}
     <ClientRouter />
-    <!-- Cloudflare Web Analytics: counts page views, sets no cookies. By hand, because GitHub serves this site. -->
-    <script
-      is:inline
-      type="module"
-      src="https://static.cloudflareinsights.com/beacon.min.js"
-      data-cf-beacon='{"token": "213da0b911ca4db388eb734caed3084b"}'
-    ></script>
+    {/* Google Analytics. Loads after the page is done, so it costs the first
+        view nothing. ClientRouter runs this once per full load; the property
+        counts the page changes after that from the browser history. */}
+    {import.meta.env.PROD && <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("consent", "default", {
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        analytics_storage: "granted",
+      });
+      // No consent banner, so no cookies where the law asks for one: EEA, UK, Switzerland.
+      gtag("consent", "default", {
+        analytics_storage: "denied",
+        // prettier-ignore
+        region: ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"],
+      });
+      gtag("js", new Date());
+      gtag("config", "G-W08TM8HEKP", {
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false,
+      });
+      addEventListener("load", () => {
+        const add = () => {
+          const s = document.createElement("script");
+          s.src = "https://www.googletagmanager.com/gtag/js?id=G-W08TM8HEKP";
+          document.head.append(s);
+        };
+        "requestIdleCallback" in window
+          ? requestIdleCallback(add, { timeout: 4000 })
+          : setTimeout(add, 1000);
+      });
+    </script>}
   </head>
   <body class="bg-background font-app text-foreground flex min-h-svh flex-col">
     <slot />

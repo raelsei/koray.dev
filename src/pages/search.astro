@@ -59,6 +59,11 @@ const pagefindBundlePath = getAssetPath("pagefind/");
 
     const params = new URLSearchParams(window.location.search);
 
+    // Past the `history` that Google Analytics wraps: through it, every pause
+    // in typing counts as a page view.
+    const setAddress = (url: string) =>
+      History.prototype.replaceState.call(history, history.state, "", url);
+
     const onIdle = window.requestIdleCallback || (cb => setTimeout(cb, 1));
 
     onIdle(async () => {
@@ -98,7 +103,7 @@ const pagefindBundlePath = getAssetPath("pagefind/");
         noWorker: true,
         processTerm: function (term: string) {
           params.set("q", term); // Update the `q` parameter in the URL
-          history.replaceState(history.state, "", "?" + params.toString()); // Push the new URL without reloading
+          setAddress("?" + params.toString());
 
           const backUrl =
             pageFindSearch?.dataset?.backurl ?? window.location.pathname;
@@ -122,7 +127,7 @@ const pagefindBundlePath = getAssetPath("pagefind/");
 
       function resetSearchParam(e: Event) {
         if ((e.target as HTMLInputElement)?.value.trim() === "") {
-          history.replaceState(history.state, "", window.location.pathname);
+          setAddress(window.location.pathname);
         }
       }
     });
